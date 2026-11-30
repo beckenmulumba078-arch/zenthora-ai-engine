@@ -1,79 +1,27 @@
-import './App.css'
+<section id="products" className="section">
+  <h2>Nos produits</h2>
+  <p>Des technologies innovantes pour transformer le monde.</p>
 
-function App() {
-  return (
-    <div className="app">
+  <div className="products-container">
 
-      <nav className="navbar">
-        <h1 className="logo">ZENTHORA</h1>
-
-        <div className="nav-links">
-          <a href="#home">Accueil</a>
-          <a href="#products">Produits</a>
-          <a href="#services">Services</a>
-          <a href="#about">À propos</a>
-          <a href="#contact">Contact</a>
-        </div>
-
-        <button className="login-button">
-          Espace client
-        </button>
-      </nav>
-
-      <main id="home" className="hero">
-        <p className="tagline">
-          TECHNOLOGY • INNOVATION • FUTURE
-        </p>
-
-        <h2>
-          Nous construisons
-          <br />
-          <span>les technologies de demain.</span>
-        </h2>
-
-        <p className="description">
-          ZENTHORA est une entreprise technologique internationale
-          spécialisée dans le développement de logiciels,
-          d'applications mobiles et de solutions numériques innovantes.
-        </p>
-
-        <div className="hero-buttons">
-          <a href="#products" className="primary-button">
-            Découvrir nos produits
-          </a>
-
-          <a href="#about" className="secondary-button">
-            Notre vision
-          </a>
-        </div>
-      </main>
-
-      <section id="products" className="section">
-        <h2>Nos produits</h2>
-        <p>Des solutions numériques conçues pour l'avenir.</p>
-      </section>
-
-      <section id="services" className="section">
-        <h2>Nos services</h2>
-        <p>Logiciels, applications mobiles et technologies innovantes.</p>
-      </section>
-
-      <section id="about" className="section">
-        <h2>À propos de ZENTHORA</h2>
-        <p>Notre ambition est de rendre la technologie accessible au monde entier.</p>
-      </section>
-
-      <section id="contact" className="section">
-        <h2>Contact</h2>
-        <p>Construisons ensemble les technologies de demain.</p>
-      </section>
-
-      <footer>
-        © 2026 ZENTHORA. Tous droits réservés.
-      </footer>
-
+    <div className="product-card">
+      <h3>ZENTHORA AI</h3>
+      <p>Des solutions d'intelligence artificielle pour simplifier le quotidien et développer les entreprises.</p>
+      <span>Intelligence artificielle</span>
     </div>
-  )
-}
 
-export default App
+    <div className="product-card">
+      <h3>ZENTHORA Apps</h3>
+      <p>Des applications mobiles modernes pour connecter les personnes et faciliter les activités.</p>
+      <span>Applications mobiles</span>
+    </div>
+
+    <div className="product-card">
+      <h3>ZENTHORA Business</h3>
+      <p>Des outils numériques pour aider les entreprises à grandir et à améliorer leurs performances.</p>
+      <span>Solutions professionnelles</span>
+    </div>
+
+  </div>
+</section>
+      
