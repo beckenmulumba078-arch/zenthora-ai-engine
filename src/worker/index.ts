@@ -1,6 +1,20 @@
 import { Hono } from "hono";
-const app = new Hono<{ Bindings: Env }>();
 
-app.get("/api/", (c) => c.json({ name: "Cloudflare" }));
+const app = new Hono();
+
+app.get("/api/", (c) => {
+  return c.json({
+    name: "ZENTHORA AI",
+    status: "online",
+    message: "Welcome to ZENTHORA AI Engine"
+  });
+});
+
+app.get("/api/health", (c) => {
+  return c.json({
+    status: "success",
+    service: "ZENTHORA AI"
+  });
+});
 
 export default app;
