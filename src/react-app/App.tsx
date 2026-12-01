@@ -133,3 +133,4 @@ function Application() {
 }
 
 export default Application;
+export { Application };
