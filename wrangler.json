@@ -3,7 +3,9 @@
   "name": "zenthora-ai-engine",
   "main": "./src/worker/index.ts",
   "compatibility_date": "2025-10-08",
-  "compatibility_flags": ["nodejs_compat"],
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
   "observability": {
     "enabled": true
   },
@@ -15,17 +17,7 @@
   "d1_databases": [
     {
       "binding": "DB",
-      "database_name": "zenthora-message"
       "database_id": "8ddcce67-3a22-4cb0-bda8-83bcdbb2d7b3"
     }
-  ],
-  "previews": {
-    "d1_databases": [
-      {
-        "binding": "DB",
-        "database_name": "zenthora-message"
-        "database_id": "8ddcce67-3a22-4cb0-bda8-83bcdbb2d7b3"
-      }
-    ]
-  }
+  ]
 }
