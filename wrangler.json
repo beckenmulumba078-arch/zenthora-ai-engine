@@ -15,7 +15,7 @@
   "d1_databases": [
     {
       "binding": "DB",
-      "database_name": "zenthora-message",
+      "database_name": "zenthora-messages",
       "database_id": "8ddcce67-3a22-4cb0-bda8-83bcdbb2d7b3"
     }
   ],
@@ -23,7 +23,7 @@
     "d1_databases": [
       {
         "binding": "DB",
-        "database_name": "zenthora-message",
+        "database_name": "zenthora-messages",
         "database_id": "8ddcce67-3a22-4cb0-bda8-83bcdbb2d7b3"
       }
     ]
